@@ -26,11 +26,11 @@
     "family": "Biriukov"
    },
    {
-    "given": "Ivan",
+    "given": "Ivan V.",
     "family": "Smirnov"
    },
    {
-    "given": "Evgeniya S.",
+    "given": "Evgeniya",
     "family": "Podyacheva"
    },
    {
@@ -50,22 +50,22 @@
     "family": "Afanasyev"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 2,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "3": {
   "doi": "10.1007/s11426-026-3452-9",
   "authors": [
    {
-    "given": "Ivan",
+    "given": "Ivan V.",
     "family": "Smirnov"
    },
    {
-    "given": "Klim",
+    "given": "Klim O.",
     "family": "Biriukov"
    },
    {
@@ -77,12 +77,12 @@
     "family": "Afanasyev"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 0,
-  "source": "crossref"
+  "cited_by": 2,
+  "source": "+openalex"
  },
  "4": {
   "doi": "10.1021/acscatal.6c01391",
@@ -123,7 +123,7 @@
     "family": "Aniskin"
    },
    {
-    "given": "Maxim A.",
+    "given": "Maxim Alekseevich",
     "family": "Shandybo"
    },
    {
@@ -271,7 +271,7 @@
   "doi": "10.1021/acs.orglett.5c04073",
   "authors": [
    {
-    "given": "Olesya",
+    "given": "Olesya V.",
     "family": "Zvereva"
    },
    {
@@ -287,7 +287,7 @@
     "family": "Podyacheva"
    },
    {
-    "given": "Evgenii",
+    "given": "Evgenii I.",
     "family": "Gutsul"
    },
    {
@@ -295,12 +295,12 @@
     "family": "Afanasyev"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 1,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "10": {
   "doi": "10.1021/acscatal.5c05228",
@@ -330,7 +330,7 @@
     "family": "Liao"
    }
   ],
-  "cited_by": 2,
+  "cited_by": 3,
   "source": "crossref"
  },
  "11": {
@@ -349,12 +349,12 @@
     "family": "Afanasyev"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 2,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "12": {
   "doi": "10.1039/D5SC00723B",
@@ -368,15 +368,15 @@
     "family": "Alexeev"
    },
    {
-    "given": "Evgeniya S.",
+    "given": "Evgeniya",
     "family": "Podyacheva"
    },
    {
-    "given": "Denis A.",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    },
    {
-    "given": "Konstantin A.",
+    "given": "Konstantin Alexandrovich",
     "family": "Lyssenko"
    },
    {
@@ -384,27 +384,27 @@
     "family": "Perekalin"
    }
   ],
-  "cited_by": 12,
-  "source": "crossref"
+  "cited_by": 13,
+  "source": "+openalex"
  },
  "13": {
   "doi": "10.59761/RCR5170",
   "authors": [
    {
-    "given": "A. R.",
+    "given": "Artemy R.",
     "family": "Fatkulin"
    },
    {
-    "given": "O. I.",
+    "given": "Oleg I.",
     "family": "Afanasyev"
    },
    {
-    "given": "D. A.",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 8,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "14": {
   "doi": "10.1021/acs.joc.5c00962",
@@ -414,11 +414,11 @@
     "family": "Fatkulin"
    },
    {
-    "given": "Vasily A.",
+    "given": "Vasily",
     "family": "Korochantsev"
    },
    {
-    "given": "Evgeniya S.",
+    "given": "Evgeniya",
     "family": "Podyacheva"
    },
    {
@@ -438,7 +438,7 @@
     "family": "Rodionov"
    },
    {
-    "given": "Ivan V.",
+    "given": "I. V.",
     "family": "Smirnov"
    },
    {
@@ -450,12 +450,12 @@
     "family": "Afanasyev"
    },
    {
-    "given": "Denis A.",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 7,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "15": {
   "doi": "10.1002/cssc.202402622",
@@ -485,12 +485,12 @@
     "family": "Beller"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 0,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "16": {
   "doi": "10.3762/bjoc.21.130",
@@ -551,7 +551,7 @@
     "family": "Li"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    },
    {
@@ -559,14 +559,14 @@
     "family": "Liao"
    }
   ],
-  "cited_by": 5,
-  "source": "crossref"
+  "cited_by": 6,
+  "source": "+openalex"
  },
  "18": {
   "doi": "10.1016/j.ccr.2024.216114",
   "authors": [
    {
-    "given": "Aleksei A.",
+    "given": "Alexey A.",
     "family": "Tsygankov"
    },
    {
@@ -578,12 +578,12 @@
     "family": "Liao"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 13,
-  "source": "crossref"
+  "cited_by": 18,
+  "source": "+openalex"
  },
  "19": {
   "doi": "10.1021/acs.joc.3c02476",
@@ -605,12 +605,12 @@
     "family": "Afanasyev"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 16,
-  "source": "crossref"
+  "cited_by": 17,
+  "source": "+openalex"
  },
  "20": {
   "doi": "10.1021/acs.joc.4c00842",
@@ -636,12 +636,12 @@
     "family": "Afanasyev"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 5,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "21": {
   "doi": "10.1039/D4CC00181H",
@@ -655,15 +655,15 @@
     "family": "Pototskiy"
    },
    {
-    "given": "Evgeniya S.",
+    "given": "Evgeniya",
     "family": "Podyacheva"
    },
    {
-    "given": "Denis A.",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    },
    {
-    "given": "Yulia V.",
+    "given": "Yulia Vladimirovna",
     "family": "Nelyubina"
    },
    {
@@ -671,8 +671,8 @@
     "family": "Perekalin"
    }
   ],
-  "cited_by": 16,
-  "source": "crossref"
+  "cited_by": 17,
+  "source": "+openalex"
  },
  "22": {
   "doi": "10.1016/j.mencom.2024.10.020",
@@ -756,7 +756,7 @@
     "family": "Korochantsev"
    },
    {
-    "given": "Artemy",
+    "given": "Artemy R.",
     "family": "Fatkulin"
    },
    {
@@ -764,7 +764,7 @@
     "family": "Podyacheva"
    },
    {
-    "given": "Alexander",
+    "given": "Alexander I.",
     "family": "Boldyrev"
    },
    {
@@ -772,12 +772,12 @@
     "family": "Afanasyev"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 4,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "25": {
   "doi": "10.1002/slct.202402788",
@@ -787,11 +787,11 @@
     "family": "Kuznetsova"
    },
    {
-    "given": "Safar M.",
+    "given": "S. M.",
     "family": "Yunusov"
    },
    {
-    "given": "Michael",
+    "given": "Michael J.",
     "family": "North"
    },
    {
@@ -799,11 +799,11 @@
     "family": "Zhereb"
    },
    {
-    "given": "Ekaterina A.",
+    "given": "Ekaterina Aleksandrovna",
     "family": "Khakina"
    },
    {
-    "given": "Alexander",
+    "given": "Alexander Vasil'evich",
     "family": "Naumkin"
    },
    {
@@ -811,15 +811,15 @@
     "family": "Lobanov"
    },
    {
-    "given": "Victor N.",
+    "given": "Victor Nikolaevich",
     "family": "Khrustalev"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    },
    {
-    "given": "Elena S.",
+    "given": "E. S.",
     "family": "Kalyuzhnaya"
    },
    {
@@ -835,22 +835,22 @@
     "family": "Kashin"
    },
    {
-    "given": "Mariam G.",
+    "given": "M.G.",
     "family": "Ezernitskaya"
    },
    {
     "given": "Yuri N.",
-    "family": "Belokon"
+    "family": "Belokoń"
    }
   ],
   "cited_by": 1,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "26": {
   "doi": "10.1038/s41467-023-40614-1",
   "authors": [
    {
-    "given": "Jie",
+    "given": "Jie Ying",
     "family": "Gao"
    },
    {
@@ -870,7 +870,7 @@
     "family": "Atia"
    },
    {
-    "given": "Narayana V.",
+    "given": "V. Narayana",
     "family": "Kalevaru"
    },
    {
@@ -882,7 +882,7 @@
     "family": "Wohlrab"
    },
    {
-    "given": "Denis A.",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    },
    {
@@ -898,8 +898,8 @@
     "family": "Beller"
    }
   ],
-  "cited_by": 41,
-  "source": "crossref"
+  "cited_by": 45,
+  "source": "+openalex"
  },
  "27": {
   "doi": "10.1039/D3SC00257H",
@@ -929,12 +929,12 @@
     "family": "Beller"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 14,
-  "source": "crossref"
+  "cited_by": 17,
+  "source": "+openalex"
  },
  "28": {
   "doi": "10.1021/acscatal.3c02965",
@@ -967,7 +967,7 @@
   "doi": "10.1021/acs.orglett.3c03726",
   "authors": [
    {
-    "given": "Vladimir B.",
+    "given": "Vladimir Borisovich",
     "family": "Kharitonov"
    },
    {
@@ -975,11 +975,11 @@
     "family": "Podyacheva"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    },
    {
-    "given": "Yulia V.",
+    "given": "Yulia Vladimirovna",
     "family": "Nelyubina"
    },
    {
@@ -991,8 +991,8 @@
     "family": "Loginov"
    }
   ],
-  "cited_by": 25,
-  "source": "crossref"
+  "cited_by": 28,
+  "source": "+openalex"
  },
  "30": {
   "doi": "10.1039/D3OB01452E",
@@ -1006,7 +1006,7 @@
     "family": "Kozlov"
    },
    {
-    "given": "Vladimir B.",
+    "given": "Vladimir Borisovich",
     "family": "Kharitonov"
    },
    {
@@ -1018,11 +1018,11 @@
     "family": "Kliuev"
    },
    {
-    "given": "Ludmila A.",
+    "given": "L. A.",
     "family": "Bulygina"
    },
    {
-    "given": "Natalya S.",
+    "given": "N. S.",
     "family": "Khrushcheva"
    },
    {
@@ -1030,12 +1030,12 @@
     "family": "Loginov"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 9,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "31": {
   "doi": "10.1016/j.mcat.2023.113432",
@@ -1057,16 +1057,16 @@
     "family": "Afanasyev"
    },
    {
-    "given": "Maria",
+    "given": "Maria I.",
     "family": "Godovikova"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 1,
-  "source": "crossref"
+  "cited_by": 4,
+  "source": "+openalex"
  },
  "32": {
   "doi": "10.1039/D3NJ01258A",
@@ -1088,7 +1088,7 @@
     "family": "Runikhina"
    },
    {
-    "given": "Olga",
+    "given": "Olga G.",
     "family": "Chusova"
    },
    {
@@ -1100,12 +1100,12 @@
     "family": "Liao"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 3,
-  "source": "crossref"
+  "cited_by": 4,
+  "source": "+openalex"
  },
  "33": {
   "doi": "10.1016/j.mencom.2023.02.008",
@@ -1150,12 +1150,12 @@
     "family": "Afanasyev"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 5,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "35": {
   "doi": "10.1039/D3NJ00728F",
@@ -1177,7 +1177,7 @@
     "family": "Podyacheva"
    },
    {
-    "given": "Olga",
+    "given": "Olga G.",
     "family": "Chusova"
    },
    {
@@ -1189,16 +1189,16 @@
     "family": "Godovikova"
    },
    {
-    "given": "Sergei",
+    "given": "Sergei E.",
     "family": "Semenov"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 4,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "36": {
   "doi": "10.1021/acscatal.2c01133",
@@ -1220,7 +1220,7 @@
     "family": "Chusov"
    }
   ],
-  "cited_by": 129,
+  "cited_by": 142,
   "source": "+openalex"
  },
  "37": {
@@ -1250,38 +1250,38 @@
   "doi": "10.1070/rcr5045",
   "authors": [
    {
-    "given": "K. O.",
+    "given": "Klim O.",
     "family": "Biriukov"
    },
    {
-    "given": "O. I.",
+    "given": "Oleg I.",
     "family": "Afanasyev"
    },
    {
-    "given": "M. I.",
+    "given": "Maria I.",
     "family": "Godovikova"
    },
    {
-    "given": "D. A.",
+    "given": "Dmitry A.",
     "family": "Loginov"
    },
    {
-    "given": "D. A.",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 8,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "39": {
   "doi": "10.1021/acs.orglett.2c02807",
   "authors": [
    {
-    "given": "Fedor",
+    "given": "Fedor S.",
     "family": "Kliuev"
    },
    {
-    "given": "Anton",
+    "given": "Anton N.",
     "family": "Kuznetsov"
    },
    {
@@ -1293,7 +1293,7 @@
     "family": "Runikhina"
    },
    {
-    "given": "Ekaterina",
+    "given": "Ekaterina A.",
     "family": "Kuchuk"
    },
    {
@@ -1305,12 +1305,12 @@
     "family": "Tsygankov"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 24,
-  "source": "crossref"
+  "cited_by": 27,
+  "source": "+openalex"
  },
  "40": {
   "doi": "10.1016/j.jcat.2021.12.018",
@@ -1328,12 +1328,12 @@
     "family": "Tsygankov"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 17,
-  "source": "crossref"
+  "cited_by": 18,
+  "source": "+openalex"
  },
  "41": {
   "doi": "10.1016/j.jcat.2022.08.014",
@@ -1347,12 +1347,12 @@
     "family": "Afanasyev"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 21,
-  "source": "crossref"
+  "cited_by": 24,
+  "source": "+openalex"
  },
  "42": {
   "doi": "10.1039/D2CC01648F",
@@ -1366,11 +1366,11 @@
     "family": "Ankudinov"
    },
    {
-    "given": "Denis A.",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    },
    {
-    "given": "Yulia V.",
+    "given": "Yulia Vladimirovna",
     "family": "Nelyubina"
    },
    {
@@ -1379,7 +1379,7 @@
    }
   ],
   "cited_by": 10,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "43": {
   "doi": "10.1021/acs.joc.2c01339",
@@ -1397,11 +1397,11 @@
     "family": "Tsygankov"
    },
    {
-    "given": "Yulia V.",
+    "given": "Yulia Vladimirovna",
     "family": "Nelyubina"
    },
    {
-    "given": "Evgenii",
+    "given": "Evgenii I.",
     "family": "Gutsul"
    },
    {
@@ -1409,12 +1409,12 @@
     "family": "Novikov"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 10,
-  "source": "crossref"
+  "cited_by": 9,
+  "source": "+openalex"
  },
  "44": {
   "doi": "10.1002/anie.202105179",
@@ -1447,18 +1447,18 @@
     "family": "Tsygankov"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 23,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "46": {
   "doi": "10.1002/chem.202100572",
   "authors": [
    {
-    "given": "Vladimir B.",
+    "given": "Vladimir Borisovich",
     "family": "Kharitonov"
    },
    {
@@ -1466,7 +1466,7 @@
     "family": "Runikhina"
    },
    {
-    "given": "Yulia V.",
+    "given": "Yulia Vladimirovna",
     "family": "Nelyubina"
    },
    {
@@ -1474,7 +1474,7 @@
     "family": "Muratov"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    },
    {
@@ -1482,76 +1482,39 @@
     "family": "Loginov"
    }
   ],
-  "cited_by": 26,
-  "source": "crossref"
+  "cited_by": 27,
+  "source": "+openalex"
  },
  "47": {
   "doi": "10.1039/D1CY00695A",
-  "authors": [
-   {
-    "given": "Klim O.",
-    "family": "Biriukov"
-   },
-   {
-    "given": "Mikhail M.",
-    "family": "Vinogradov"
-   },
-   {
-    "given": "Oleg I.",
-    "family": "Afanasyev"
-   },
-   {
-    "given": "Dmitry V.",
-    "family": "Vasilyev"
-   },
-   {
-    "given": "Alexey A.",
-    "family": "Tsygankov"
-   },
-   {
-    "given": "Maria",
-    "family": "Godovikova"
-   },
-   {
-    "given": "Yulia V.",
-    "family": "Nelyubina"
-   },
-   {
-    "given": "Dmitry A.",
-    "family": "Loginov"
-   },
-   {
-    "given": "Denis",
-    "family": "Chusov"
-   }
-  ],
-  "cited_by": 11,
-  "source": "crossref"
+  "authors": [],
+  "cited_by": null,
+  "source": "+openalex"
  },
  "48": {
   "doi": "10.1002/chem.202101768",
   "authors": [
    {
-    "given": "Sofiya",
+    "given": "Sofiya A.",
     "family": "Runikhina"
    },
    {
-    "given": "Dmitry",
+    "given": "Dmitry B.",
     "family": "Eremin"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 12,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "49": {
   "doi": "10.1016/j.jorganchem.2021.121806",
   "authors": [
    {
-    "given": "Maria",
+    "given": "Maria V.",
     "family": "Makarova"
    },
    {
@@ -1559,39 +1522,39 @@
     "family": "Afanasyev"
    },
    {
-    "given": "Fedor",
+    "given": "Fedor S.",
     "family": "Kliuev"
    },
    {
-    "given": "Yulia V.",
+    "given": "Yulia Vladimirovna",
     "family": "Nelyubina"
    },
    {
-    "given": "Maria",
+    "given": "Maria I.",
     "family": "Godovikova"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 8,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "50": {
   "doi": "10.1016/j.mencom.2021.11.004",
   "authors": [
    {
-    "given": "Sofiya",
+    "given": "Sofiya A.",
     "family": "Runikhina"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 3,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "51": {
   "doi": "10.1039/D1CY00695A",
@@ -1609,7 +1572,7 @@
     "family": "Afanasyev"
    },
    {
-    "given": "Dmitry V.",
+    "given": "Dmitry",
     "family": "Vasilyev"
    },
    {
@@ -1617,11 +1580,11 @@
     "family": "Tsygankov"
    },
    {
-    "given": "Maria",
+    "given": "Maria I.",
     "family": "Godovikova"
    },
    {
-    "given": "Yulia V.",
+    "given": "Yulia Vladimirovna",
     "family": "Nelyubina"
    },
    {
@@ -1629,87 +1592,18 @@
     "family": "Loginov"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 11,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "52": {
   "doi": "10.1002/anie.201914233",
-  "authors": [
-   {
-    "given": "Gabrielle A.",
-    "family": "Leith"
-   },
-   {
-    "given": "Allison M.",
-    "family": "Rice"
-   },
-   {
-    "given": "Brandon J.",
-    "family": "Yarbrough"
-   },
-   {
-    "given": "Anna A.",
-    "family": "Berseneva"
-   },
-   {
-    "given": "Richard T.",
-    "family": "Ly"
-   },
-   {
-    "given": "Charles N.",
-    "family": "Buck"
-   },
-   {
-    "given": "Denis",
-    "family": "Chusov"
-   },
-   {
-    "given": "Amy J.",
-    "family": "Brandt"
-   },
-   {
-    "given": "Donna A.",
-    "family": "Chen"
-   },
-   {
-    "given": "Benjamin W.",
-    "family": "Lamm"
-   },
-   {
-    "given": "Morgan",
-    "family": "Stefik"
-   },
-   {
-    "given": "Kenneth S.",
-    "family": "Stephenson"
-   },
-   {
-    "given": "Mark D.",
-    "family": "Smith"
-   },
-   {
-    "given": "Aaron K.",
-    "family": "Vannucci"
-   },
-   {
-    "given": "Perry J.",
-    "family": "Pellechia"
-   },
-   {
-    "given": "Sophya",
-    "family": "Garashchuk"
-   },
-   {
-    "given": "Natalia B.",
-    "family": "Shustova"
-   }
-  ],
-  "cited_by": 33,
-  "source": "crossref"
+  "authors": [],
+  "cited_by": null,
+  "source": "+openalex"
  },
  "53": {
   "doi": "10.1021/acs.joc.0c00794",
@@ -1723,7 +1617,7 @@
     "family": "Podyacheva"
    },
    {
-    "given": "Alexander",
+    "given": "A. Yu.",
     "family": "Rudenko"
    },
    {
@@ -1731,47 +1625,22 @@
     "family": "Tsygankov"
    },
    {
-    "given": "Maria",
+    "given": "Maria V.",
     "family": "Makarova"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 36,
-  "source": "crossref"
+  "cited_by": 39,
+  "source": "+openalex"
  },
  "54": {
   "doi": "10.1016/j.jorganchem.2020.121468",
-  "authors": [
-   {
-    "given": "Vladimir B.",
-    "family": "Kharitonov"
-   },
-   {
-    "given": "Vladimir S.",
-    "family": "Ostrovskii"
-   },
-   {
-    "given": "Yulia V.",
-    "family": "Nelyubina"
-   },
-   {
-    "given": "Dmitry V.",
-    "family": "Muratov"
-   },
-   {
-    "given": "Denis",
-    "family": "Chusov"
-   },
-   {
-    "given": "Dmitry A.",
-    "family": "Loginov"
-   }
-  ],
-  "cited_by": 9,
-  "source": "crossref"
+  "authors": [],
+  "cited_by": null,
+  "source": "+openalex"
  },
  "55": {
   "doi": "10.1002/cctc.201901465",
@@ -1781,7 +1650,7 @@
     "family": "Tsygankov"
    },
    {
-    "given": "Maria",
+    "given": "Maria V.",
     "family": "Makarova"
    },
    {
@@ -1793,7 +1662,7 @@
     "family": "Kashin"
    },
    {
-    "given": "Alexander V.",
+    "given": "Alexander Vasil'evich",
     "family": "Naumkin"
    },
    {
@@ -1801,12 +1670,12 @@
     "family": "Loginov"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 11,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "56": {
   "doi": "10.1055/s-0040-1707961",
@@ -1824,51 +1693,18 @@
     "family": "Komarova"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 12,
-  "source": "crossref"
+  "cited_by": 13,
+  "source": "+openalex"
  },
  "57": {
   "doi": "10.1016/j.mencom.2020.01.037",
-  "authors": [
-   {
-    "given": "Oleg I.",
-    "family": "Afanasyev"
-   },
-   {
-    "given": "Ilia",
-    "family": "Cherkashchenko"
-   },
-   {
-    "given": "Anton",
-    "family": "Kuznetsov"
-   },
-   {
-    "given": "Fedor",
-    "family": "Kliuev"
-   },
-   {
-    "given": "Sergey",
-    "family": "Semenov"
-   },
-   {
-    "given": "Olga",
-    "family": "Chusova"
-   },
-   {
-    "given": "Gleb",
-    "family": "Denisov"
-   },
-   {
-    "given": "Denis",
-    "family": "Chusov"
-   }
-  ],
-  "cited_by": 7,
-  "source": "crossref"
+  "authors": [],
+  "cited_by": null,
+  "source": "+openalex"
  },
  "58": {
   "doi": "10.1002/ejoc.202001087",
@@ -1886,7 +1722,7 @@
     "family": "Solyev"
    },
    {
-    "given": "Ivan",
+    "given": "Ivan V.",
     "family": "Smirnov"
    },
    {
@@ -1898,35 +1734,18 @@
     "family": "Semenov"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 5,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "59": {
   "doi": "10.1002/ejoc.202000438",
-  "authors": [
-   {
-    "given": "Vladimir S.",
-    "family": "Ostrovskii"
-   },
-   {
-    "given": "Sofiya A.",
-    "family": "Runikhina"
-   },
-   {
-    "given": "Oleg I.",
-    "family": "Afanasyev"
-   },
-   {
-    "given": "Denis",
-    "family": "Chusov"
-   }
-  ],
-  "cited_by": 2,
-  "source": "crossref"
+  "authors": [],
+  "cited_by": null,
+  "source": "+openalex"
  },
  "60": {
   "doi": "10.1021/acs.chemrev.9b00383",
@@ -1948,7 +1767,7 @@
     "family": "Chusov"
    }
   ],
-  "cited_by": 809,
+  "cited_by": 816,
   "source": "crossref"
  },
  "61": {
@@ -1963,7 +1782,7 @@
     "family": "Zarochintsev"
    },
    {
-    "given": "Tatiana",
+    "given": "Tatiana N.",
     "family": "Petrushina"
    },
    {
@@ -1971,15 +1790,15 @@
     "family": "Cherkasova"
    },
    {
-    "given": "Gleb",
+    "given": "Gleb L.",
     "family": "Denisov"
    },
    {
-    "given": "Ilia",
+    "given": "Ilia Romanovich",
     "family": "Cherkashchenko"
    },
    {
-    "given": "Olga",
+    "given": "Olga G.",
     "family": "Chusova"
    },
    {
@@ -1987,8 +1806,8 @@
     "family": "Jinho"
    },
    {
-    "given": "Chun",
-    "family": "Man‐Seog"
+    "given": "Man-Seog",
+    "family": "Chun"
    },
    {
     "given": "Dmitry L.",
@@ -1999,12 +1818,12 @@
     "family": "Semenov"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
   "cited_by": 7,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "62": {
   "doi": "10.1055/s-0037-1611788",
@@ -2022,16 +1841,16 @@
     "family": "Tsygankov"
    },
    {
-    "given": "Maria",
+    "given": "Maria V.",
     "family": "Makarova"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 95,
-  "source": "crossref"
+  "cited_by": 115,
+  "source": "+openalex"
  },
  "63": {
   "doi": "10.1002/chem.201904605",
@@ -2045,7 +1864,7 @@
     "family": "Afanasyev"
    },
    {
-    "given": "Klim",
+    "given": "Klim O.",
     "family": "Biriukov"
    },
    {
@@ -2054,48 +1873,27 @@
    },
    {
     "given": "Martin",
-    "family": "Klussmann"
+    "family": "Klußmann"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 16,
-  "source": "crossref"
+  "cited_by": 17,
+  "source": "+openalex"
  },
  "64": {
   "doi": "10.1002/ejoc.201901175",
-  "authors": [
-   {
-    "given": "Karim",
-    "family": "Muratov"
-   },
-   {
-    "given": "Oleg I.",
-    "family": "Afanasyev"
-   },
-   {
-    "given": "Ekaterina",
-    "family": "Kuchuk"
-   },
-   {
-    "given": "Sofiya",
-    "family": "Runikhina"
-   },
-   {
-    "given": "Denis",
-    "family": "Chusov"
-   }
-  ],
-  "cited_by": 5,
-  "source": "crossref"
+  "authors": [],
+  "cited_by": null,
+  "source": "+openalex"
  },
  "65": {
   "doi": "10.1021/acs.organomet.9b00378",
   "authors": [
    {
-    "given": "Vladimir B.",
+    "given": "Vladimir Borisovich",
     "family": "Kharitonov"
    },
    {
@@ -2103,7 +1901,7 @@
     "family": "Podyacheva"
    },
    {
-    "given": "Yulia V.",
+    "given": "Yulia Vladimirovna",
     "family": "Nelyubina"
    },
    {
@@ -2111,15 +1909,15 @@
     "family": "Muratov"
    },
    {
-    "given": "Alexander S.",
+    "given": "Аlexander S.",
     "family": "Peregudov"
    },
    {
-    "given": "Gleb",
+    "given": "Gleb L.",
     "family": "Denisov"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    },
    {
@@ -2128,30 +1926,13 @@
    }
   ],
   "cited_by": 17,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "66": {
   "doi": "10.1039/C8OB02561D",
-  "authors": [
-   {
-    "given": "Ekaterina",
-    "family": "Kuchuk"
-   },
-   {
-    "given": "Karim",
-    "family": "Muratov"
-   },
-   {
-    "given": "Dmitry S.",
-    "family": "Perekalin"
-   },
-   {
-    "given": "Denis",
-    "family": "Chusov"
-   }
-  ],
-  "cited_by": 7,
-  "source": "crossref"
+  "authors": [],
+  "cited_by": null,
+  "source": "+openalex"
  },
  "67": {
   "doi": "10.1016/j.tetlet.2018.12.070",
@@ -2161,47 +1942,22 @@
     "family": "Podyacheva"
    },
    {
-    "given": "Ekaterina",
+    "given": "Ekaterina A.",
     "family": "Kuchuk"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 55,
-  "source": "crossref"
+  "cited_by": 65,
+  "source": "+openalex"
  },
  "68": {
   "doi": "10.1002/anie.201801703",
-  "authors": [
-   {
-    "given": "Evgeniya A.",
-    "family": "Trifonova"
-   },
-   {
-    "given": "Nikita M.",
-    "family": "Ankudinov"
-   },
-   {
-    "given": "Andrey A.",
-    "family": "Mikhaylov"
-   },
-   {
-    "given": "Denis A.",
-    "family": "Chusov"
-   },
-   {
-    "given": "Yulia V.",
-    "family": "Nelyubina"
-   },
-   {
-    "given": "Dmitry S.",
-    "family": "Perekalin"
-   }
-  ],
-  "cited_by": 214,
-  "source": "crossref"
+  "authors": [],
+  "cited_by": null,
+  "source": "+openalex"
  },
  "69": {
   "doi": "10.1021/acs.orglett.8b03375",
@@ -2223,42 +1979,42 @@
     "family": "Chusov"
    }
   ],
-  "cited_by": 14,
+  "cited_by": 13,
   "source": "+openalex"
  },
  "70": {
   "doi": "10.1021/acs.organomet.8b00311",
   "authors": [
    {
-    "given": "Vladimir B.",
+    "given": "Vladimir Borisovich",
     "family": "Kharitonov"
    },
    {
-    "given": "Maria",
+    "given": "Maria V.",
     "family": "Makarova"
    },
    {
-    "given": "Mikhail A.",
+    "given": "Mikhail Anatol'evich",
     "family": "Arsenov"
    },
    {
-    "given": "Yulia V.",
+    "given": "Yulia Vladimirovna",
     "family": "Nelyubina"
    },
    {
-    "given": "Olga",
+    "given": "Olga G.",
     "family": "Chusova"
    },
    {
-    "given": "Alexander S.",
+    "given": "Аlexander S.",
     "family": "Peregudov"
    },
    {
-    "given": "Semen S.",
+    "given": "S. S.",
     "family": "Zlotskii"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    },
    {
@@ -2267,7 +2023,7 @@
    }
   ],
   "cited_by": 30,
-  "source": "crossref"
+  "source": "+openalex"
  },
  "71": {
   "doi": "10.1016/j.mencom.2018.03.001",
@@ -2277,47 +2033,22 @@
     "family": "Tsygankov"
    },
    {
-    "given": "Maria",
+    "given": "Maria V.",
     "family": "Makarova"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 48,
-  "source": "crossref"
+  "cited_by": 52,
+  "source": "+openalex"
  },
  "72": {
   "doi": "10.1055/s-0036-1588817",
-  "authors": [
-   {
-    "given": "Oleg",
-    "family": "Afanasyev"
-   },
-   {
-    "given": "Alexey",
-    "family": "Tsygankov"
-   },
-   {
-    "given": "Dmitry",
-    "family": "Usanov"
-   },
-   {
-    "given": "Dmitry",
-    "family": "Perekalin"
-   },
-   {
-    "given": "Alexandra",
-    "family": "Samoylova"
-   },
-   {
-    "given": "Denis",
-    "family": "Chusov"
-   }
-  ],
-  "cited_by": 10,
-  "source": "crossref"
+  "authors": [],
+  "cited_by": null,
+  "source": "+openalex"
  },
  "73": {
   "doi": "10.1039/c7ob02795h",
@@ -2331,75 +2062,18 @@
     "family": "Usanov"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 21,
-  "source": "crossref"
+  "cited_by": 23,
+  "source": "+openalex"
  },
  "74": {
   "doi": "10.1055/s-0036-1588382",
-  "authors": [
-   {
-    "given": "Denis",
-    "family": "Chusov"
-   },
-   {
-    "given": "Alexey",
-    "family": "Tsygankov"
-   },
-   {
-    "given": "Man-Seog",
-    "family": "Chun"
-   },
-   {
-    "given": "Alexandra",
-    "family": "Samoylova"
-   },
-   {
-    "given": "Seongyeon",
-    "family": "Kwon"
-   },
-   {
-    "given": "Yuliya",
-    "family": "Kreschenova"
-   },
-   {
-    "given": "Suhyeon",
-    "family": "Kim"
-   },
-   {
-    "given": "Euijin",
-    "family": "Shin"
-   },
-   {
-    "given": "Jinho",
-    "family": "Oh"
-   },
-   {
-    "given": "Tatyana",
-    "family": "Strelkova"
-   },
-   {
-    "given": "Valerii",
-    "family": "Kolesov"
-   },
-   {
-    "given": "Fedor",
-    "family": "Zubkov"
-   },
-   {
-    "given": "Sergei",
-    "family": "Semenov"
-   },
-   {
-    "given": "Ivan",
-    "family": "Fedyanin"
-   }
-  ],
-  "cited_by": 2,
-  "source": "crossref"
+  "authors": [],
+  "cited_by": null,
+  "source": "+openalex"
  },
  "75": {
   "doi": "10.1039/c5cc08577b",
@@ -2421,16 +2095,16 @@
     "family": "Novikov"
    },
    {
-    "given": "Yulia V.",
+    "given": "Yulia Vladimirovna",
     "family": "Nelyubina"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 27,
-  "source": "crossref"
+  "cited_by": 29,
+  "source": "+openalex"
  },
  "76": {
   "doi": "10.1021/acscatal.5b02916",
@@ -2487,12 +2161,12 @@
     "family": "Usanov"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 20,
-  "source": "crossref"
+  "cited_by": 21,
+  "source": "+openalex"
  },
  "78": {
   "doi": "10.1021/acs.organomet.6b00539",
@@ -2510,11 +2184,11 @@
     "family": "Shved"
    },
    {
-    "given": "Yulia V.",
+    "given": "Yulia Vladimirovna",
     "family": "Nelyubina"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    },
    {
@@ -2526,35 +2200,14 @@
     "family": "Kudinov"
    }
   ],
-  "cited_by": 27,
-  "source": "crossref"
+  "cited_by": 29,
+  "source": "+openalex"
  },
  "79": {
   "doi": "10.1021/ol503595m",
-  "authors": [
-   {
-    "given": "Pavel N.",
-    "family": "Kolesnikov"
-   },
-   {
-    "given": "Niyaz Z.",
-    "family": "Yagafarov"
-   },
-   {
-    "given": "Dmitry L.",
-    "family": "Usanov"
-   },
-   {
-    "given": "Victor I.",
-    "family": "Maleev"
-   },
-   {
-    "given": "Denis",
-    "family": "Chusov"
-   }
-  ],
-  "cited_by": 57,
-  "source": "crossref"
+  "authors": [],
+  "cited_by": null,
+  "source": "+openalex"
  },
  "80": {
   "doi": "10.1002/cctc.201500493",
@@ -2572,7 +2225,7 @@
     "family": "Moskovets"
    },
    {
-    "given": "Nikolai D.",
+    "given": "N. D.",
     "family": "Kagramanov"
    },
    {
@@ -2580,18 +2233,18 @@
     "family": "Maleev"
    },
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    }
   ],
-  "cited_by": 23,
-  "source": "crossref"
+  "cited_by": 25,
+  "source": "+openalex"
  },
  "81": {
   "doi": "10.1002/anie.201400059",
   "authors": [
    {
-    "given": "Denis",
+    "given": "Denis Alexandrovich",
     "family": "Chusov"
    },
    {
@@ -2599,35 +2252,14 @@
     "family": "List"
    }
   ],
-  "cited_by": 116,
-  "source": "crossref"
+  "cited_by": 125,
+  "source": "+openalex"
  },
  "82": {
   "doi": "10.1021/ol502424t",
-  "authors": [
-   {
-    "given": "Pavel N.",
-    "family": "Kolesnikov"
-   },
-   {
-    "given": "Dmitry L.",
-    "family": "Usanov"
-   },
-   {
-    "given": "Evgeniya A.",
-    "family": "Barablina"
-   },
-   {
-    "given": "Victor I.",
-    "family": "Maleev"
-   },
-   {
-    "given": "Denis",
-    "family": "Chusov"
-   }
-  ],
-  "cited_by": 28,
-  "source": "crossref"
+  "authors": [],
+  "cited_by": null,
+  "source": "+openalex"
  },
- "_fetched": "2026-11-01"
+ "_fetched": "2026-12-01"
 }
